@@ -1,0 +1,16 @@
+<svg width="1200" height="900" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Regalo in legno">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9b48a"/><stop offset="1" stop-color="#a9713d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#wood)"/>
+  <g stroke="#4a2d17" stroke-width="6" fill="none" stroke-linejoin="round">
+    <rect x="250" y="270" width="300" height="200" fill="#8a5a2b"/>
+    <rect x="230" y="220" width="340" height="60" fill="#6f4520"/>
+    <line x1="400" y1="220" x2="400" y2="470" stroke-width="10"/>
+    <path d="M400 220 C340 150 260 170 285 210 C300 235 360 230 400 220"/>
+    <path d="M400 220 C460 150 540 170 515 210 C500 235 440 230 400 220"/>
+  </g>
+  <text x="400" y="535" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#4a2d17">Regalo</text>
+</svg>

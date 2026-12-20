@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIAMBRAL — Creazioni in legno e pirografia artigianale</title>
+  <meta name="description" content="FIAMBRAL: creazioni in legno artigianali con pirografo e non solo. Pirografia, incisioni personalizzate e arredo casa per ogni occasione. Prenota su WhatsApp.">
+  <meta name="theme-color" content="#2b1d16">
+  <link rel="icon" href="images/LogoFiambral.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= INTESTAZIONE ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="logo-icon" src="images/LogoFiambral.png" alt="Logo FIAMBRAL">
+        <span class="brand-text">
+          <strong>FIAMBRAL</strong>
+          <small>Creazioni in legno · Pirografia artigianale</small>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="#vetrina">Vetrina</a>
+        <a href="#tecniche">Tecniche</a>
+        <a href="#come-ordinare">Come ordinare</a>
+        <a href="#contatti">Contatti</a>
+        <a class="btn btn-whatsapp btn-sm" href="https://wa.me/393668781188?text=Ciao!%20Ho%20visto%20il%20tuo%20sito%20e%20vorrei%20informazioni%20su%20una%20creazione%20in%20legno." target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Fatto a mano · Pezzi unici · Su ordinazione</p>
+          <h1>Creazioni in legno<br>col fuoco e col&nbsp;cuore</h1>
+          <p class="hero-sub">
+            Sono <strong>FIAMBRAL</strong>: pirografia, incisioni personalizzate e arredo in legno
+            artigianale per la casa e per ogni occasione — un regalo, un ricordo o un pezzo
+            unico pensato solo per te.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#vetrina">Vedi le creazioni</a>
+            <a class="btn btn-whatsapp" href="https://wa.me/393668781188?text=Ciao!%20Ho%20visto%20il%20tuo%20sito%20e%20vorrei%20informazioni%20su%20una%20creazione%20in%20legno." target="_blank" rel="noopener">Prenota su WhatsApp</a>
+          </div>
+          <ul class="hero-points">
+            <li>Personalizzabile con foto, nomi e dediche</li>
+            <li>Ritiro fisico o spedizione in tutta Italia</li>
+          </ul>
+        </div>
+        <div class="hero-logo">
+          <img src="images/LogoFiambral.png" alt="FIAMBRAL — logo inciso nel legno">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= IN BREVE ================= -->
+    <section class="strip">
+      <div class="container strip-grid">
+        <div><strong>Fatto a mano</strong><span>Ogni pezzo è unico, mai in serie</span></div>
+        <div><strong>Pirografia</strong><span>Disegni bruciati a mano libera sul legno</span></div>
+        <div><strong>Per ogni occasione</strong><span>Compleanni, matrimoni, Natale, anniversari</span></div>
+        <div><strong>Su ordinazione</strong><span>Dimmi l'idea, la realizzo per te</span></div>
+      </div>
+    </section>
+
+    <!-- ================= VETRINA ================= -->
+    <section id="vetrina" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Vetrina</p>
+          <h2>Le mie creazioni</h2>
+          <p>Tocca una foto per ingrandirla. Ti è piaciuta una creazione o ne vuoi una simile personalizzata? Scrivimi su WhatsApp.</p>
+        </div>
+
+        <div class="filters" id="filters">
+          <button type="button" class="chip is-active" data-filter="tutte">Tutte</button>
+          <button type="button" class="chip" data-filter="pirografia">Pirografia &amp; incisioni</button>
+          <button type="button" class="chip" data-filter="casa">Casa &amp; arredo</button>
+          <button type="button" class="chip" data-filter="occasioni">Occasioni speciali</button>
+          <button type="button" class="chip" data-filter="varie">Varie</button>
+        </div>
+
+        <!--
+          ============================================================
+          COME AGGIUNGERE UNA FOTO ALLA VETRINA
+          1) Copia il file della foto nella cartella images/
+             (esempio: images/pirografia-quadro-cavallo.jpg)
+          2) Copia uno dei blocchi <article class="photo-card"> qui sotto
+          3) Cambia: nome file (src), categoria (data-categoria),
+             titolo e nome nel messaggio WhatsApp.
+          Categorie ammesse: pirografia | casa | occasioni | varie
+          ============================================================
+        -->
+        <div class="gallery" id="gallery">
+
+          <article class="photo-card" data-categoria="casa" data-titolo="Tagliere">
+            <figure><img width="1200" height="900" src="images/tagliere.svg" alt="Tagliere in legno"></figure>
+            <div class="photo-body">
+              <span class="photo-cat">Casa &amp; arredo</span>
+              <h3 class="photo-title">Tagliere</h3>
+              <a class="btn btn-whatsapp btn-sm" href="https://wa.me/393668781188?text=Ciao!%20Ho%20visto%20%22Tagliere%22%20nella%20vetrina%20e%20vorrei%20informazioni." target="_blank" rel="noopener">La voglio / una simile</a>
+            </div>
+          </article>
+
+          <article class="photo-card" data-categoria="casa" data-titolo="Appendi chiavi personalizzato">
+            <figure><img src="images/appendichiavi-ingresso.jpg" width="1200" height="900" alt="Appendi chiavi in legno con scritta Famiglia Peroni realizzata a pirografo"></figure>
+            <div class="photo-body">
+              <span class="photo-cat">Casa &amp; arredo</span>
+              <h3 class="photo-title">Appendi chiavi personalizzato</h3>
+              <a class="btn btn-whatsapp btn-sm" href="https://wa.me/393668781188?text=Ciao!%20Ho%20visto%20%22Appendi%20chiavi%20personalizzato%22%20nella%20vetrina%20e%20vorrei%20informazioni." target="_blank" rel="noopener">La voglio / una simile</a>
+            </div>
+          </article>
+
+          <article class="photo-card" data-categoria="casa" data-titolo="Orologio da tavolo personalizzato">
+            <figure><img src="images/orologio-tavolo-01.jpg" width="1200" height="900" alt="Orologio da tavolo in legno personalizzato con pirografia"></figure>
+            <div class="photo-body">
+              <span class="photo-cat">Casa &amp; arredo</span>
+              <h3 class="photo-title">Orologio da tavolo personalizzato</h3>
+              <a class="btn btn-whatsapp btn-sm" href="https://wa.me/393668781188?text=Ciao!%20Ho%20visto%20%22Orologio%20da%20tavolo%20personalizzato%22%20nella%20vetrina%20e%20vorrei%20informazioni." target="_blank" rel="noopener">La voglio / una simile</a>
+            </div>
+          </article>
+
+          <article class="photo-card" data-categoria="occasioni" data-titolo="Regalo">
+            <figure><img width="1200" height="900" src="images/regalo.svg" alt="Regalo in legno"></figure>
+            <div class="photo-body">
+              <span class="photo-cat">Occasioni speciali</span>
+              <h3 class="photo-title">Regalo</h3>
+              <a class="btn btn-whatsapp btn-sm" href="https://wa.me/393668781188?text=Ciao!%20Ho%20visto%20%22Regalo%22%20nella%20vetrina%20e%20vorrei%20informazioni." target="_blank" rel="noopener">La voglio / una simile</a>
+            </div>
+          </article>
+
+          <article class="photo-card" data-categoria="pirografia" data-titolo="Pirografia animale">
+            <figure><img width="1200" height="900" src="images/pirografia-animale.svg" alt="Pirografia di un animale"></figure>
+            <div class="photo-body">
+              <span class="photo-cat">Pirografia &amp; incisioni</span>
+              <h3 class="photo-title">Pirografia animale</h3>
+              <a class="btn btn-whatsapp btn-sm" href="https://wa.me/393668781188?text=Ciao!%20Ho%20visto%20%22Pirografia%20animale%22%20nella%20vetrina%20e%20vorrei%20informazioni." target="_blank" rel="noopener">La voglio / una simile</a>
+            </div>
+          </article>
+
+
+          <article class="photo-card" data-categoria="varie" data-titolo="Portachiavi">
+            <figure><img width="1200" height="900" src="images/portachiavi.svg" alt="Portachiavi in legno"></figure>
+            <div class="photo-body">
+              <span class="photo-cat">Varie</span>
+              <h3 class="photo-title">Portachiavi</h3>
+              <a class="btn btn-whatsapp btn-sm" href="https://wa.me/393668781188?text=Ciao!%20Ho%20visto%20%22Portachiavi%22%20nella%20vetrina%20e%20vorrei%20informazioni." target="_blank" rel="noopener">La voglio / una simile</a>
+            </div>
+          </article>
+
+          <article class="photo-card" data-categoria="varie" data-titolo="Altre idee">
+            <figure><img width="1200" height="900" src="images/altre-idee.svg" alt="Altre idee in legno"></figure>
+            <div class="photo-body">
+              <span class="photo-cat">Varie</span>
+              <h3 class="photo-title">Altre idee</h3>
+              <a class="btn btn-whatsapp btn-sm" href="https://wa.me/393668781188?text=Ciao!%20Ho%20visto%20%22Altre%20idee%22%20nella%20vetrina%20e%20vorrei%20informazioni." target="_blank" rel="noopener">La voglio / una simile</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TECNICHE ================= -->
+    <section id="tecniche" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Cosa realizzo</p>
+          <h2>Legno, fuoco e fantasia</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Pirografia</h3>
+            <p>Ritratti, animali, paesaggi e disegni bruciati a mano libera con il pirografo su tavole, quadri e oggetti in legno. Puoi mandarmi la tua foto: la trasformo in un'opera unica.</p>
+          </article>
+          <article class="card">
+            <h3>Incisioni personalizzate</h3>
+            <p>Nomi, date, dediche, loghi e frasi incise su targhe, taglieri, scatole e oggetti ricordo per rendere ogni pezzo davvero tuo.</p>
+          </article>
+          <article class="card">
+            <h3>Casa &amp; arredo</h3>
+            <p>Taglieri, appendichiavi, orologi da tavolo o da appendere, portachiavi, decorazioni e piccoli complementi d'arredo in legno per dare calore e carattere alla tua casa o al tuo locale.</p>
+          </article>
+          <article class="card">
+            <h3>Per ogni occasione</h3>
+            <p>Regali di compleanno, matrimoni, battesimi, anniversari, Natale e ricorrenze speciali: creazioni pensate per emozionare chi le riceve.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COME ORDINARE ================= -->
+    <section id="come-ordinare" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Come ordinare</p>
+          <h2>Tre semplici passi</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Scegli o racconta la tua idea</h3>
+            <p>Sfoglia la vetrina oppure descrivimi cosa hai in mente: foto da riprodurre, dimensioni, scritta o dedica da incidere.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Scrivimi su WhatsApp</h3>
+            <p>Contattami su WhatsApp: parliamo del progetto, dei tempi e del costo prima di iniziare.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Ritiro o spedizione</h3>
+            <p>Puoi ritirare la creazione di persona, oppure te la spedisco ovunque in Italia con spese di spedizione a carico dell'acquirente.</p>
+          </li>
+        </ol>
+        <div class="center-actions">
+          <a class="btn btn-whatsapp" href="https://wa.me/393668781188?text=Ciao!%20Ho%20visto%20il%20tuo%20sito%20e%20vorrei%20informazioni%20su%20una%20creazione%20in%20legno." target="_blank" rel="noopener">Inizia la tua creazione su WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTATTI ================= -->
+    <section id="contatti" class="section section-dark">
+      <div class="container contact-inner">
+        <p class="eyebrow eyebrow-light">Contatti</p>
+        <h2>Hai un'idea in mente?</h2>
+        <p>
+          Raccontamela su WhatsApp: per prezzi, tempi e personalizzazioni ti rispondo direttamente io.
+          Ritiro fisico disponibile, oppure spedizione in tutta Italia a carico dell'acquirente.
+        </p>
+        <a class="btn btn-whatsapp btn-lg" href="https://wa.me/393668781188?text=Ciao!%20Ho%20visto%20il%20tuo%20sito%20e%20vorrei%20informazioni%20su%20una%20creazione%20in%20legno." target="_blank" rel="noopener">
+          Scrivimi su WhatsApp
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= PIE' DI PAGINA ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>FIAMBRAL</strong> — Creazioni in legno e pirografia artigianale su misura.</p>
+      <p class="footer-small">Ogni creazione è un pezzo unico, realizzato a mano su ordinazione.</p>
+    </div>
+  </footer>
+
+  <!-- Pulsante WhatsApp fisso (angolo in basso a destra) -->
+  <a class="whatsapp-float" href="https://wa.me/393668781188?text=Ciao!%20Ho%20visto%20il%20tuo%20sito%20e%20vorrei%20informazioni%20su%20una%20creazione%20in%20legno." target="_blank" rel="noopener" aria-label="Contattami su WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.6 2 6.5L4 29l7.8-2c1.3.7 2.7 1 4.2 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.4 0-2.8-.4-4-1.1l-.3-.2-3 .8.8-2.9-.2-.3a9.9 9.9 0 1 1 6.7 3.7zm5.4-7.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.5.1-.2 0-.3 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1 2.9 1.2 3.1c.1.2 2 3.1 5 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Finestra foto ingrandita (si apre cliccando una foto) -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Anteprima creazione">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Chiudi">×</button>
+    <button type="button" class="lightbox-nav prev" id="lightboxPrev" aria-label="Foto precedente">‹</button>
+    <figure class="lightbox-box">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption>
+        <strong id="lightboxTitle"></strong>
+        <a class="btn btn-whatsapp btn-sm" id="lightboxWhatsapp" href="#" target="_blank" rel="noopener">La voglio / una simile</a>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav next" id="lightboxNext" aria-label="Foto successiva">›</button>
+  </div>
+
+  <!-- ================= PICCOLO SCRIPT: filtri e foto ingrandita ================= -->
+  <script>
+    var NUMERO_WHATSAPP = "393668781188"; // numero collegato ai pulsanti (non visibile in pagina)
+
+    // --- Filtri categoria ---
+    var chips = document.querySelectorAll(".chip");
+    var cards = document.querySelectorAll(".photo-card");
+
+    chips.forEach(function (chip) {
+      chip.addEventListener("click", function () {
+        chips.forEach(function (c) { c.classList.remove("is-active"); });
+        chip.classList.add("is-active");
+
+        var filtro = chip.getAttribute("data-filter");
+        cards.forEach(function (card) {
+          var mostra = (filtro === "tutte" || card.getAttribute("data-categoria") === filtro);
+          card.style.display = mostra ? "" : "none";
+        });
+      });
+    });
+
+    // --- Foto ingrandita (lightbox) ---
+    var lightbox = document.getElementById("lightbox");
+    var lbImg = document.getElementById("lightboxImg");
+    var lbTitle = document.getElementById("lightboxTitle");
+    var lbWa = document.getElementById("lightboxWhatsapp");
+    var indice = 0;
+
+    function cardVisibili() {
+      var lista = [];
+      cards.forEach(function (card) {
+        if (card.style.display !== "none") lista.push(card);
+      });
+      return lista;
+    }
+
+    function apriLightbox(card) {
+      var lista = cardVisibili();
+      indice = lista.indexOf(card);
+      aggiornaLightbox(lista);
+      lightbox.hidden = false;
+      document.body.style.overflow = "hidden";
+    }
+
+    function aggiornaLightbox(lista) {
+      var card = lista[indice];
+      var img = card.querySelector("img");
+      var titolo = card.getAttribute("data-titolo");
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbTitle.textContent = titolo;
+      var messaggio = "Ciao! Ho visto \"" + titolo + "\" nella vetrina e vorrei informazioni.";
+      lbWa.href = "https://wa.me/" + NUMERO_WHATSAPP + "?text=" + encodeURIComponent(messaggio);
+    }
+
+    function sposta(dir) {
+      var lista = cardVisibili();
+      indice = (indice + dir + lista.length) % lista.length;
+      aggiornaLightbox(lista);
+    }
+
+    function chiudiLightbox() {
+      lightbox.hidden = true;
+      document.body.style.overflow = "";
+    }
+
+    cards.forEach(function (card) {
+      card.querySelector("figure").addEventListener("click", function () { apriLightbox(card); });
+    });
+
+    document.getElementById("lightboxClose").addEventListener("click", chiudiLightbox);
+    document.getElementById("lightboxPrev").addEventListener("click", function () { sposta(-1); });
+    document.getElementById("lightboxNext").addEventListener("click", function () { sposta(1); });
+    lightbox.addEventListener("click", function (e) { if (e.target === lightbox) chiudiLightbox(); });
+    document.addEventListener("keydown", function (e) {
+      if (lightbox.hidden) return;
+      if (e.key === "Escape") chiudiLightbox();
+      if (e.key === "ArrowRight") sposta(1);
+      if (e.key === "ArrowLeft") sposta(-1);
+    });
+  </script>
+
+</body>
+</html>

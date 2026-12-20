@@ -1,0 +1,10 @@
+<svg width="1200" height="900" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Altre idee">
+  <rect width="800" height="600" fill="#faf3eb"/>
+  <g fill="none" stroke="#8a5a2b" stroke-width="8">
+    <circle cx="400" cy="270" r="150"/>
+    <circle cx="400" cy="270" r="105"/>
+    <circle cx="400" cy="270" r="60"/>
+    <circle cx="400" cy="270" r="15" fill="#8a5a2b"/>
+  </g>
+  <text x="400" y="500" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#5b3a22">Altre idee</text>
+</svg>
